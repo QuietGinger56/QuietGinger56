@@ -1,16 +1,19 @@
-## Hi there 👋
+# Greetings, I'm QuietGinger56 💡
 
-<!--
-**QuietGinger56/QuietGinger56** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Open-source maintainer · speaks Arabic
 
-Here are some ideas to get you started:
+**Toolbox:** Java, Python & Flask, TypeScript & Next.js, Elixir, Kotlin
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About me
+
+- 💬 Ask me about clean code
+- 📍 Based in Seoul, Korea
+- 🗣️ Conversational Turkish
+
+### Right now
+
+- 🧪 Exploring side projects
+- 🔨 Building a browser extension
+- 📚 Learning Zig and R
+
+_Always happy to talk shop._
